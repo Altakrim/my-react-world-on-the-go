@@ -1,6 +1,6 @@
 import { Suspense } from 'react'
 import './App.css'
-import Countries from './components/Countries/Countries'
+import Countries from './components/Countries'
 
 
 const CountriesPromise = fetch('https://openapi.programming-hero.com/api/all')

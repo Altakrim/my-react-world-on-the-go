@@ -1,0 +1,10 @@
+.Countries {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background-color: aliceblue;
+    color: black;
+    padding: 10px;
+    margin: 10px;
+    border :2 solid green;
+}
